@@ -1,0 +1,28 @@
+.reservation {
+  padding: 60px 20px;
+  background-color: #ffe0b2;
+  text-align: center;
+}
+
+.reservation-form {
+  display: flex;
+  flex-direction: column;
+  max-width: 400px;
+  margin: auto;
+  gap: 15px;
+}
+
+.reservation-form input,
+.reservation-form button {
+  padding: 12px;
+  font-size: 1rem;
+  border: none;
+  border-radius: 5px;
+}
+
+.reservation-form button {
+  background-color: #ff5722;
+  color: white;
+  cursor: pointer;
+  font-weight: bold;
+}
